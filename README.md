@@ -4,6 +4,7 @@
 
 ---
 ## Screenshots
+![Music Player](/musicplayer.png)
 
 View screenshots of all tabs and Mini Player mode in **[screenshots.md](screenshots.md)**.
 

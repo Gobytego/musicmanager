@@ -78,3 +78,6 @@ View screenshots of all tabs and Mini Player mode in **[screenshots.md](screensh
 2. Make the launcher executable:
    ```bash
    chmod +x musicmanager.sh
+3. Add musicmanager.sh to any launcher or run it from your terminal
+4. First launch it will warn you if you do not have all dependencies installed and which ones you will need
+   Usually just need to install yt-dlp and python3-pyqt6 (the install for this varies from distro to distro)

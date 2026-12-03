@@ -1,6 +1,6 @@
 # GoByteGo Music Manager
 
-**GoByteGo Music Manager** (v0.62) is a Linux desktop application built with Python and PyQt6 for managing an offline music library and syncing it to a Digital Audio Player (DAP). It combines a music player, YouTube audio downloader, playlist builder, album art editor, ID3 tag editor, and `rsync`-based library sync tools in one interface.
+**GoByteGo Music Manager** (v0.62) is a Linux desktop application built with Python and PyQt6 for managing an offline music library and syncing it to a Digital Audio Player (DAP). It combines a music player, YT audio downloader, playlist builder, album art editor, ID3 tag editor, and `rsync`-based library sync tools in one interface.
 
 ---
 

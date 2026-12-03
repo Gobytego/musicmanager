@@ -5,7 +5,7 @@
 ---
 ## Screenshots
 
-View screenshots of all tabs and Mini Player mode in **[SCREENSHOTS.md](SCREENSHOTS.md)**.
+View screenshots of all tabs and Mini Player mode in **[screenshots.md](screenshots.md)**.
 
 ## Features
 
